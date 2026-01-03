@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDAWproyecto</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/png" href="imgs/logo.png">
+
+
+</head>
+
+<body>
+    <div id="pagCrearCuenta">
+        <div id="arriba">
+            <button onclick="volverIndexSinSesion()">Volver</button>
+        </div>
+        <div id="formularioCrearCuenta">
+            <h1>Ingresa tus datos</h1>
+
+            <form id="form-crearCuenta">
+                <p>Nombre de usuario:</p>
+                <input type="text" id="usuario" placeholder="Usuario" required>
+
+                <p>Correo:</p>
+                <input type="email" id="correo" placeholder="Correo" required>
+
+                <p>Contraseña:</p>
+                <input type="password" id="password" placeholder="Contraseña" required>
+
+                <p id="usuario-repetido">El usuario o correo ya existen</p>
+
+                <button type="submit">Crear sesión</button>
+            </form>
+        </div>
+
+
+    </div>
+
+
+
+    <script src="js/pagPrincipal.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+#form-crear-mapa {
+    max-width: 900px;
+    margin: 0 auto;
+}
+#contenedor-zonas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+    justify-content: center;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+#acciones-mapa {
+    position: fixed;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 20px;
+    z-index: 900;
+}
+#acciones-mapa button {
+    padding: 10px 20px;
+    background-color: #3c8527;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+}
+#acciones-mapa button:hover {
+    background-color: #4aa332;
+}
+#formulario-nueva-zona {
+    padding-top: 60px;
+}
+
+.zona-form {
+    background-color: #2a2a2a;
+    border: 2px solid #3a3a3a;
+    padding: 20px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.zona-form:hover {
+    transform: scale(1.03);
+    border-color: #3c8527;
+}
+.zona-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.zona-header h3 {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+.btn-eliminar {
+    background-color: transparent;
+    border: none;
+    color: #ff4d4d;
+    font-size: 16px;
+    cursor: pointer;
+}
+.btn-eliminar:hover {
+    color: #ff7777;
+}
+
+.zona-form input,
+.zona-form textarea {
+    width: 100%;
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    color: white;
+    padding: 8px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+.zona-form textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+#btn-agregar-zona {
+    margin-top: 25px;
+    padding: 10px;
+    background-color: #3c8527;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+}
+#btn-agregar-zona:hover {
+    background-color: #4aa332;
+}
+#btn-crear-mapa {
+    margin-top: 25px;
+    padding: 10px;
+    background-color: #3c8527;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+}
+#btn-crear-mapa:hover {
+    background-color: #4aa332;
+}
+p {
+    padding-top: 5px;
+}
+#mapa-repetido{
+    display: none;
+}
+
+
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    #form-crear-mapa {
+        padding: 0 15px;
+    }
+    #contenedor-zonas {
+        gap: 15px;
+    }
+    #acciones-mapa {
+        top: 60px;
+        gap: 12px;
+    }
+    #acciones-mapa button {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+    .zona-form {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    #contenedor-zonas {
+        /* una columna en vez de 3 xd */
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    #acciones-mapa {
+        position: static;
+        transform: none;
+        margin: 15px auto;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    #acciones-mapa button {
+        width: 100%;
+        max-width: 260px;
+        font-size: 12px;
+    }
+    .zona-header h3 {
+        font-size: 12px;
+    }
+    .zona-form input,
+    .zona-form textarea {
+        font-size: 11px;
+    }
+    #btn-agregar-zona,
+    #btn-crear-mapa {
+        width: 100%;
+        font-size: 12px;
+    }
+}
+@media (hover: none) {
+    .zona-form:hover {
+        transform: none;
+    }
+}
+

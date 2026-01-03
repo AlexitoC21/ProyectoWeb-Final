@@ -1,0 +1,218 @@
+#barra-acciones {
+    background-color: #2a2a2a;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    z-index: 1000;
+}
+#barra-acciones button {
+    padding: 10px 18px;
+    font-size: 12px;
+    background-color: #3c8527;
+    color: white;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+#barra-acciones button:hover {
+    background-color: #4aa332;
+}
+
+#barra-acciones button.eliminar {
+    background-color: #7a1f1f;
+    border-color: #5c1717;
+}
+#barra-acciones button.eliminar:hover {
+    background-color: #9c2a2a;
+}
+
+.bloque {
+    background-color: #2a2a2a;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+.bloque label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 15px;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+}
+.bloque input,
+.bloque textarea {
+    width: 100%;
+    background-color: #1e1e1e;
+    color: white;
+    padding: 10px;
+    font-size: 13px;
+}
+.bloque textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.btn-imagen,
+.btn-imagen-zona {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #555;
+    color: #ccc;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+}
+#lista-zonas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+.zona-item {
+    background-color: #2a2a2a;
+    border: 2px solid #3a3a3a;
+    padding: 20px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.zona-item[draggable="true"] {
+    cursor: grab;
+}
+.zona-item:active {
+    cursor: grabbing;
+}
+.zona-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.zona-header strong {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+.zona-header .drag {
+    font-size: 18px;
+    color: #aaa;
+    cursor: grab;
+    margin-right: 8px;
+}
+.btn-eliminar-zona {
+    background-color: transparent;
+    border: none;
+    color: #ff5c5c;
+    font-size: 16px;
+    cursor: pointer;
+}
+.btn-eliminar-zona:hover {
+    color: #ff8888;
+}
+
+.zona-item input,
+.zona-item textarea {
+    width: 100%;
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    color: white;
+    padding: 8px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+.zona-item textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+#btn-agregar-zona {
+    margin-top: 35px;
+    padding: 12px;
+    width: 100%;
+    background-color: #3c8527;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+}
+#btn-agregar-zona:hover {
+    background-color: #4aa332;
+}
+
+.autocomplete-items {
+    position: absolute;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    z-index: 9999;
+    max-height: 250px;
+    overflow-y: auto;
+}
+.autocomplete-items div {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #d4d4d4;
+    color: #333;
+}
+.autocomplete-items div:hover {
+    background-color: #d1d1d1;
+}
+
+.input-file {
+    display: none;
+}
+.label-file {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #3c8527;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+}
+.label-file:hover {
+    background-color: #4aa332;
+}
+
+
+/* Responsivo */
+@media (max-width: 480px) {
+    #barra-acciones {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+        position: sticky;
+        top: 0;
+    }
+    #barra-acciones button {
+        width: 100%;
+        font-size: 12px;
+        padding: 10px;
+    }
+    .bloque {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+    .bloque label {
+        font-size: 11px;
+    }
+    .bloque input,
+    .bloque textarea {
+        font-size: 12px;
+        padding: 8px;
+    }
+    #lista-zonas {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .zona-header strong {
+        font-size: 11px;
+    }
+    .zona-item input,
+    .zona-item textarea {
+        font-size: 11px;
+    }
+    #btn-agregar-zona {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+

@@ -1,0 +1,389 @@
+@font-face {
+    font-family: 'Minecraftia';
+    src: url('fonts/Minecraft.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+.pag-principal {
+    max-width: 1200px;
+    margin: auto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+h1, h2, p {
+    font-family: 'Minecraftia', monospace;
+    letter-spacing: .115em;
+}
+h1 {
+    letter-spacing: .15em;
+}
+
+/* Displays de sesiones */
+#con-sesion {
+    display: none;
+}
+#arriba {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding: 15px 20px;
+    background-color: #2a2a2a;
+    border-bottom: 2px solid #3a3a3a;
+}
+#arriba button {
+    padding: 8px 16px;
+    background-color: #3c8527;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+#arriba button:hover {
+    background-color: #2f6b1f;
+}
+
+/* Zona central */
+#zona-medio {
+    padding: 40px 20px;
+    text-align: center;
+}
+#Titulo-principal {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+#zona-medio p {
+    font-size: 16px;
+    color: #cfcfcf;
+}
+#con-sesion h1 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+
+/* Iniciar sesion */
+#panel-login{
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #2a2a2a;
+    padding: 25px;
+    border: 2px solid #3a3a3a;
+    width: 300px;
+    z-index: 1000;
+}
+#panel-login h2 {
+    margin-bottom: 15px;
+    text-align: center;
+    color: #ffffff;
+}
+#panel-login input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    color: white;
+}
+#panel-login button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    background-color: #3c8527;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+#panel-login button.cancelar {
+    background-color: #555;
+}
+#incorrecto {
+    display: none;
+    color: rgb(178, 34, 34);
+}
+
+/* Cerrar sesion */
+#panel-cerrar {
+    display: none;
+    position: fixed;
+    inset: 0;
+    margin: auto;
+}
+#panel-cerrar h2 {
+    margin-bottom: 15px;
+    text-align: center;
+    color: #ffffff;
+}
+#panel-cerrar input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    color: white;
+}
+#panel-cerrar button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    background-color: #3c8527;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+#panel-cerrar button.cancelar {
+    background-color: gray;
+}
+
+/* Crear cuenta */
+#pagCrearCuenta {
+    min-height: 100vh;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+}
+#formularioCrearCuenta {
+    margin: auto;
+    background-color: #2a2a2a;
+    padding: 35px 30px 30px;
+    border: 2px solid #3a3a3a;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+}
+#formularioCrearCuenta h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+#formularioCrearCuenta input {
+    padding: 10px;
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    color: white;
+    font-size: 14px;
+}
+#formularioCrearCuenta input:focus {
+    border-color: #3c8527;
+}
+#formularioCrearCuenta button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #3c8527;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+#formularioCrearCuenta button:hover {
+    background-color: #2f6b1f;
+}
+#formularioCrearCuenta p {
+    margin-bottom: 4px;
+    margin-top: 12px;
+    font-size: 13px;
+}
+#formularioCrearCuenta #usuario-repetido {
+    display: none;
+    color: rgb(178, 34, 34);
+}
+
+/* Botones de navegación */
+#opciones-usuario {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+#opciones-usuario button {
+    padding: 15px 30px;
+    font-size: 14px;
+    background-color: #3c8527;
+    border: 2px solid #2f6b1f;
+    color: white;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+#opciones-usuario button:hover {
+    background-color: #2f6b1f;
+}
+
+/* Listas de mapas */
+.lista-mapas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+.card-mapa {
+    background-color: #2a2a2a;
+    border: 2px solid #3a3a3a;
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+}
+.card-mapa:hover {
+    transform: scale(1.03);
+    border-color: #3c8527;
+}
+.card-mapa img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    border: 1px solid #444;
+}
+.card-mapa h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+.card-mapa p {
+    font-size: 12px;
+    color: #cfcfcf;
+    margin-bottom: 10px;
+}
+#error-zonas {
+    color: #ff5c5c;
+    font-size: 13px;
+    margin-top: 10px;
+    display: none;
+}
+
+
+/* Esta cosa esta bien feota xddddd, responsivo */
+img {
+    max-width: 100%;
+    height: auto;
+}
+button {
+    touch-action: manipulation;
+}
+
+@media (max-width: 768px) {
+    .pag-principal {
+        padding: 0 15px;
+    }
+    #arriba {
+        padding: 12px 15px;
+        gap: 10px;
+    }
+    #arriba button {
+        font-size: 13px;
+        padding: 7px 14px;
+    }
+    #Titulo-principal {
+        font-size: 24px;
+    }
+    #zona-medio p {
+        font-size: 14px;
+    }
+    #opciones-usuario {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    #opciones-usuario button {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+    .lista-mapas {
+        gap: 18px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+     #arriba {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+    #arriba button {
+        width: 100%;
+        font-size: 12px;
+    }
+    h1, h2 {
+        font-size: 18px;
+        letter-spacing: .1em;
+    }
+    p {
+        font-size: 12px;
+        letter-spacing: .08em;
+    }
+    #Titulo-principal {
+        font-size: 20px;
+    }
+
+    #panel-login {
+        width: 90%;
+        max-width: 320px;
+        padding: 20px;
+    }
+
+    #formularioCrearCuenta {
+        width: 90%;
+        padding: 25px 20px;
+    }
+    #formularioCrearCuenta h1 {
+        font-size: 18px;
+    }
+    #formularioCrearCuenta input {
+        font-size: 13px;
+    }
+
+    #opciones-usuario {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 25px;
+    }
+    #opciones-usuario button {
+        width: 100%;
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    .lista-mapas {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 15px;
+    }
+    .card-mapa img {
+        height: 130px;
+    }
+    .card-mapa h3 {
+        font-size: 13px;
+    }
+    .card-mapa p {
+        font-size: 11px;
+    }
+}
+@media (hover: none) {
+    .card-mapa:hover {
+        transform: none;
+    }
+}
+
+/* Esto de aquí es para cambiar la tipografía pq sino no se lee bien xd */
+@media (max-width: 480px) {
+    p {
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: normal;
+    }
+}
+

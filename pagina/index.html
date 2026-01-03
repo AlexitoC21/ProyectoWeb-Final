@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDAWproyecto</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/png" href="imgs/logo.png">
+
+
+</head>
+
+<body>
+
+    <div class="pag-principal">
+
+        <!-- sin sesión -->
+        <div id="sin-sesion">
+            <div id="arriba">
+                <button onclick="mostrarLogin()">Iniciar sesión</button>
+                <button>Crear cuenta</button>
+            </div>
+
+            <div id="zona-medio">
+                <h1 id="Titulo-principal">Bienvenido a tu organizador de mapas</h1>
+                <p>Inicia sesión para ver y administrar tus mapas CTM.</p>
+            </div>
+        </div>
+
+        <!-- con sesión -->
+        <div id="con-sesion">
+            <div id="arriba">
+                <button onclick="cerrarSesion()">Cerrar sesión</button>
+            </div>
+
+            <div id="zona-medio">
+                <h1>Mis mapas</h1>
+                <p>Aquí puedes crear, editar y ver el avance de tus mapas.</p>
+            </div>
+        </div>
+
+        <!-- Para iniciar sesión -->
+        <div id="panel-login">
+            <h2>Iniciar sesión</h2>
+
+            <input type="text" id="correo" placeholder="Correo">
+            <input type="password" id="password" placeholder="Contraseña">
+
+            <button onclick="login()">Entrar</button>
+            <button class="cancelar" onclick="cerrarLogin()">Cancelar</button>
+        </div>
+
+    </div>
+
+    <script src="js/pagPrincipal.js"></script>
+</body>
+
+
+</html>
